@@ -1,4 +1,4 @@
-# Research entries follow the order, titles, authors, and statuses in the November 2026 CV.
+# Research entries follow the order, titles, authors, and statuses in the latest CV.
 # Omit github or recognition when the CV does not provide one.
 sections:
   - id: job-market-paper
@@ -17,7 +17,7 @@ sections:
       - title: "How Organizations Shape Human-AI Collaboration Through Aggregation"
         authors: "Roh, A., & Jia, N."
         year: 2025
-        status: "Minor Revision at Strategy Science"
+        status: "Conditionally Accepted at Strategy Science"
         abstract: >-
           The common competition-centric view of Artificial Intelligence (AI) suggests that AI and humans
           should be assigned to different tasks based on their respective strengths. However, there is an
